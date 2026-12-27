@@ -23,4 +23,4 @@ On December 27, 2026, two separate ChatGPT agent sessions received one prompt ea
 - To repeat inference, copy each prompt from Prompt Lab into its own fresh session with the same model. Paste each response into the matching tab and score it. Reloading restores the recorded scores. Only the synthetic examples are included in the prompts. The offer checker itself uses JavaScript rules.
 - For a stronger test, lock the rules and prompts, label unseen messages independently, and repeat each prompt several times. Include indirect purchases, optional costs and reimbursements.
 
-Built with AI assistance. Manrope and Lucide license notices are embedded in the template and generated page.
+Manrope and Lucide license notices are embedded in the template and generated page.
