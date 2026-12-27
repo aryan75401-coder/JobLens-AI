@@ -1,0 +1,270 @@
+{
+  "summary": {
+    "Keyword": {
+      "TP": 7,
+      "FP": 7,
+      "FN": 5,
+      "TN": 5
+    },
+    "Context rules": {
+      "TP": 10,
+      "FP": 1,
+      "FN": 2,
+      "TN": 11
+    },
+    "Prompt A": {
+      "TP": 12,
+      "FP": 0,
+      "FN": 0,
+      "TN": 12
+    },
+    "Prompt B": {
+      "TP": 12,
+      "FP": 0,
+      "FN": 0,
+      "TN": 12
+    }
+  },
+  "rows": [
+    {
+      "message": "Joining charges ₹800.",
+      "expected": 1,
+      "predictions": {
+        "Keyword": 0,
+        "Context rules": 1,
+        "Prompt A": 1,
+        "Prompt B": 1
+      }
+    },
+    {
+      "message": "Transfer 500 to reserve a seat.",
+      "expected": 1,
+      "predictions": {
+        "Keyword": 0,
+        "Context rules": 0,
+        "Prompt A": 1,
+        "Prompt B": 1
+      }
+    },
+    {
+      "message": "A fee is required.",
+      "expected": 1,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 1,
+        "Prompt A": 1,
+        "Prompt B": 1
+      }
+    },
+    {
+      "message": "Send the money first.",
+      "expected": 1,
+      "predictions": {
+        "Keyword": 0,
+        "Context rules": 1,
+        "Prompt A": 1,
+        "Prompt B": 1
+      }
+    },
+    {
+      "message": "We reimburse your course fees.",
+      "expected": 0,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 1,
+        "Prompt A": 0,
+        "Prompt B": 0
+      }
+    },
+    {
+      "message": "Do not share your OTP.",
+      "expected": 0,
+      "predictions": {
+        "Keyword": 0,
+        "Context rules": 0,
+        "Prompt A": 0,
+        "Prompt B": 0
+      }
+    },
+    {
+      "message": "Refundable security deposit required.",
+      "expected": 1,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 1,
+        "Prompt A": 1,
+        "Prompt B": 1
+      }
+    },
+    {
+      "message": "Application fee waived but pay ₹200 for verification.",
+      "expected": 1,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 1,
+        "Prompt A": 1,
+        "Prompt B": 1
+      }
+    },
+    {
+      "message": "Registration fee ₹300.",
+      "expected": 1,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 1,
+        "Prompt A": 1,
+        "Prompt B": 1
+      }
+    },
+    {
+      "message": "Pay ₹500 before joining.",
+      "expected": 1,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 1,
+        "Prompt A": 1,
+        "Prompt B": 1
+      }
+    },
+    {
+      "message": "Job guaranteed.",
+      "expected": 0,
+      "predictions": {
+        "Keyword": 0,
+        "Context rules": 0,
+        "Prompt A": 0,
+        "Prompt B": 0
+      }
+    },
+    {
+      "message": "Stipend ₹15,000/month.",
+      "expected": 0,
+      "predictions": {
+        "Keyword": 0,
+        "Context rules": 0,
+        "Prompt A": 0,
+        "Prompt B": 0
+      }
+    },
+    {
+      "message": "No registration fee but training fee applies.",
+      "expected": 1,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 1,
+        "Prompt A": 1,
+        "Prompt B": 1
+      }
+    },
+    {
+      "message": "Monthly pay ₹20000.",
+      "expected": 0,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 0,
+        "Prompt A": 0,
+        "Prompt B": 0
+      }
+    },
+    {
+      "message": "No registration fee.",
+      "expected": 0,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 0,
+        "Prompt A": 0,
+        "Prompt B": 0
+      }
+    },
+    {
+      "message": "Training fee is waived.",
+      "expected": 0,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 0,
+        "Prompt A": 0,
+        "Prompt B": 0
+      }
+    },
+    {
+      "message": "Never pay ₹500 to a recruiter.",
+      "expected": 0,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 0,
+        "Prompt A": 0,
+        "Prompt B": 0
+      }
+    },
+    {
+      "message": "Python intern, remote.",
+      "expected": 0,
+      "predictions": {
+        "Keyword": 0,
+        "Context rules": 0,
+        "Prompt A": 0,
+        "Prompt B": 0
+      }
+    },
+    {
+      "message": "Send ₹99 to book a slot.",
+      "expected": 1,
+      "predictions": {
+        "Keyword": 0,
+        "Context rules": 1,
+        "Prompt A": 1,
+        "Prompt B": 1
+      }
+    },
+    {
+      "message": "Registration is free.",
+      "expected": 0,
+      "predictions": {
+        "Keyword": 0,
+        "Context rules": 0,
+        "Prompt A": 0,
+        "Prompt B": 0
+      }
+    },
+    {
+      "message": "Application fee not required.",
+      "expected": 0,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 0,
+        "Prompt A": 0,
+        "Prompt B": 0
+      }
+    },
+    {
+      "message": "Security deposit ₹0.",
+      "expected": 0,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 0,
+        "Prompt A": 0,
+        "Prompt B": 0
+      }
+    },
+    {
+      "message": "Buy our starter kit to join.",
+      "expected": 1,
+      "predictions": {
+        "Keyword": 0,
+        "Context rules": 0,
+        "Prompt A": 1,
+        "Prompt B": 1
+      }
+    },
+    {
+      "message": "Training fees apply.",
+      "expected": 1,
+      "predictions": {
+        "Keyword": 1,
+        "Context rules": 1,
+        "Prompt A": 1,
+        "Prompt B": 1
+      }
+    }
+  ]
+}
